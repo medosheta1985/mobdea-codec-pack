@@ -11,6 +11,13 @@ codec updater.
 > player engine separately. Binaries remain outside Git and are assembled by a
 > pinned, hash-generating build script.
 
+## Download
+
+- **Installer:** [Mobdea_Codec_Pack_Setup.exe](https://github.com/medosheta1985/mobdea-codec-pack/releases/latest/download/Mobdea_Codec_Pack_Setup.exe)
+- **Portable ZIP:** [Mobdea_Codec_Pack_Portable_1.0.0.zip](https://github.com/medosheta1985/mobdea-codec-pack/releases/latest/download/Mobdea_Codec_Pack_Portable_1.0.0.zip)
+- **Release page:** [v1.0.0](https://github.com/medosheta1985/mobdea-codec-pack/releases/tag/v1.0.0)
+- **Setup SHA-256:** `286b62f5959f2793bc133f083adb85e0b59dc9f6b173e97ded5c351aabf2e440`
+
 ![Mobdea dashboard](docs/screenshot-dashboard.png)
 
 *Player frame: Big Buck Bunny, Â© Blender Foundation, CC BY 3.0. The screenshot
