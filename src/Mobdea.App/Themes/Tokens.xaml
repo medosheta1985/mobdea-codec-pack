@@ -1,0 +1,136 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+  <Color x:Key="Color.Background">#0B0E14</Color>
+  <Color x:Key="Color.BackgroundRaised">#10141D</Color>
+  <Color x:Key="Color.Glass">#B8141A26</Color>
+  <Color x:Key="Color.GlassStrong">#E61A2231</Color>
+  <Color x:Key="Color.GlassSoft">#7A101622</Color>
+  <Color x:Key="Color.Border">#22FFFFFF</Color>
+  <Color x:Key="Color.BorderStrong">#38FFFFFF</Color>
+  <Color x:Key="Color.Cyan">#00F5D4</Color>
+  <Color x:Key="Color.CyanDim">#8000F5D4</Color>
+  <Color x:Key="Color.Violet">#7B2CBF</Color>
+  <Color x:Key="Color.VioletBright">#9D4EDD</Color>
+  <Color x:Key="Color.Magenta">#F72585</Color>
+  <Color x:Key="Color.TextPrimary">#F5F8FF</Color>
+  <Color x:Key="Color.TextSecondary">#A6B2C8</Color>
+  <Color x:Key="Color.TextMuted">#69758C</Color>
+  <Color x:Key="Color.Success">#3DDC97</Color>
+  <Color x:Key="Color.Warning">#FFB020</Color>
+  <Color x:Key="Color.Danger">#FF5C7A</Color>
+  <Color x:Key="Color.Info">#55B8FF</Color>
+
+  <SolidColorBrush x:Key="Brush.Background" Color="{StaticResource Color.Background}" />
+  <SolidColorBrush x:Key="Brush.BackgroundRaised" Color="{StaticResource Color.BackgroundRaised}" />
+  <SolidColorBrush x:Key="Brush.Glass" Color="{StaticResource Color.Glass}" />
+  <SolidColorBrush x:Key="Brush.GlassStrong" Color="{StaticResource Color.GlassStrong}" />
+  <SolidColorBrush x:Key="Brush.GlassSoft" Color="{StaticResource Color.GlassSoft}" />
+  <SolidColorBrush x:Key="Brush.Border" Color="{StaticResource Color.Border}" />
+  <SolidColorBrush x:Key="Brush.BorderStrong" Color="{StaticResource Color.BorderStrong}" />
+  <SolidColorBrush x:Key="Brush.Cyan" Color="{StaticResource Color.Cyan}" />
+  <SolidColorBrush x:Key="Brush.CyanDim" Color="{StaticResource Color.CyanDim}" />
+  <SolidColorBrush x:Key="Brush.Violet" Color="{StaticResource Color.Violet}" />
+  <SolidColorBrush x:Key="Brush.VioletBright" Color="{StaticResource Color.VioletBright}" />
+  <SolidColorBrush x:Key="Brush.Magenta" Color="{StaticResource Color.Magenta}" />
+  <SolidColorBrush x:Key="Brush.TextPrimary" Color="{StaticResource Color.TextPrimary}" />
+  <SolidColorBrush x:Key="Brush.TextSecondary" Color="{StaticResource Color.TextSecondary}" />
+  <SolidColorBrush x:Key="Brush.TextMuted" Color="{StaticResource Color.TextMuted}" />
+  <SolidColorBrush x:Key="Brush.Success" Color="{StaticResource Color.Success}" />
+  <SolidColorBrush x:Key="Brush.Warning" Color="{StaticResource Color.Warning}" />
+  <SolidColorBrush x:Key="Brush.Danger" Color="{StaticResource Color.Danger}" />
+  <SolidColorBrush x:Key="Brush.Info" Color="{StaticResource Color.Info}" />
+  <SolidColorBrush x:Key="Brush.Transparent" Color="Transparent" />
+  <SolidColorBrush x:Key="Brush.Black" Color="#000000" />
+
+  <LinearGradientBrush x:Key="Brush.Accent" StartPoint="0,0" EndPoint="1,1">
+    <GradientStop Color="#00F5D4" Offset="0" />
+    <GradientStop Color="#4DD9E8" Offset="0.42" />
+    <GradientStop Color="#9D4EDD" Offset="0.78" />
+    <GradientStop Color="#F72585" Offset="1" />
+  </LinearGradientBrush>
+
+  <LinearGradientBrush x:Key="Brush.AccentSoft" StartPoint="0,0" EndPoint="1,0">
+    <GradientStop Color="#3300F5D4" Offset="0" />
+    <GradientStop Color="#227B2CBF" Offset="1" />
+  </LinearGradientBrush>
+
+  <LinearGradientBrush x:Key="Brush.Window" StartPoint="0,0" EndPoint="1,1">
+    <GradientStop Color="#0B0E14" Offset="0" />
+    <GradientStop Color="#0E131D" Offset="0.48" />
+    <GradientStop Color="#090B11" Offset="1" />
+  </LinearGradientBrush>
+
+  <LinearGradientBrush x:Key="Brush.Sidebar" StartPoint="0,0" EndPoint="0,1">
+    <GradientStop Color="#D90E131D" Offset="0" />
+    <GradientStop Color="#E60A0D14" Offset="0.55" />
+    <GradientStop Color="#F20A0D13" Offset="1" />
+  </LinearGradientBrush>
+
+  <LinearGradientBrush x:Key="Brush.Hero" StartPoint="0,0" EndPoint="1,1">
+    <GradientStop Color="#3320305A" Offset="0" />
+    <GradientStop Color="#1A123044" Offset="0.55" />
+    <GradientStop Color="#1A24102E" Offset="1" />
+  </LinearGradientBrush>
+
+  <LinearGradientBrush x:Key="Brush.CyanFade" StartPoint="0,0" EndPoint="0,1">
+    <GradientStop Color="#00F5D4" Offset="0" />
+    <GradientStop Color="#007B2CBF" Offset="1" />
+  </LinearGradientBrush>
+
+  <RadialGradientBrush x:Key="Brush.CyanGlow" Center="0.5,0.5" GradientOrigin="0.5,0.5" RadiusX="0.5" RadiusY="0.5">
+    <GradientStop Color="#6600F5D4" Offset="0" />
+    <GradientStop Color="#0000F5D4" Offset="1" />
+  </RadialGradientBrush>
+
+  <RadialGradientBrush x:Key="Brush.VioletGlow" Center="0.5,0.5" GradientOrigin="0.5,0.5" RadiusX="0.5" RadiusY="0.5">
+    <GradientStop Color="#667B2CBF" Offset="0" />
+    <GradientStop Color="#007B2CBF" Offset="1" />
+  </RadialGradientBrush>
+
+  <FontFamily x:Key="Font.Display">Segoe UI Variable Display, Segoe UI, Tahoma</FontFamily>
+  <FontFamily x:Key="Font.Body">Segoe UI Variable Text, Segoe UI, Tahoma</FontFamily>
+  <FontFamily x:Key="Font.Mono">Cascadia Mono, Consolas, Segoe UI</FontFamily>
+
+  <sys:Double x:Key="FontSize.Display">34</sys:Double>
+  <sys:Double x:Key="FontSize.H1">26</sys:Double>
+  <sys:Double x:Key="FontSize.H2">20</sys:Double>
+  <sys:Double x:Key="FontSize.H3">15</sys:Double>
+  <sys:Double x:Key="FontSize.Body">13.5</sys:Double>
+  <sys:Double x:Key="FontSize.Small">12</sys:Double>
+  <sys:Double x:Key="FontSize.Micro">10.5</sys:Double>
+
+  <DropShadowEffect x:Key="Shadow.Card" BlurRadius="30" ShadowDepth="8" Direction="270"
+                    Color="#CC000000" Opacity="0.55" RenderingBias="Performance" />
+  <DropShadowEffect x:Key="Shadow.GlowCyan" BlurRadius="28" ShadowDepth="0" Color="#9900F5D4"
+                    Opacity="0.8" RenderingBias="Performance" />
+  <DropShadowEffect x:Key="Shadow.GlowViolet" BlurRadius="32" ShadowDepth="0" Color="#997B2CBF"
+                    Opacity="0.7" RenderingBias="Performance" />
+  <DropShadowEffect x:Key="Shadow.Button" BlurRadius="14" ShadowDepth="3" Color="#AA000000"
+                    Opacity="0.5" RenderingBias="Performance" />
+
+  <Thickness x:Key="PagePadding">40,26,40,40</Thickness>
+
+  <Style x:Key="CardBorder" TargetType="{x:Type Border}">
+    <Setter Property="Background" Value="{StaticResource Brush.Glass}" />
+    <Setter Property="BorderBrush" Value="{StaticResource Brush.Border}" />
+    <Setter Property="BorderThickness" Value="1" />
+    <Setter Property="CornerRadius" Value="18" />
+    <Setter Property="Padding" Value="22" />
+    <Setter Property="Effect" Value="{StaticResource Shadow.Card}" />
+    <Setter Property="SnapsToDevicePixels" Value="True" />
+  </Style>
+
+  <Style x:Key="SubtleCardBorder" TargetType="{x:Type Border}" BasedOn="{StaticResource CardBorder}">
+    <Setter Property="Background" Value="{StaticResource Brush.GlassSoft}" />
+    <Setter Property="Effect" Value="{x:Null}" />
+    <Setter Property="Padding" Value="18" />
+  </Style>
+
+  <Style x:Key="Divider" TargetType="{x:Type Border}">
+    <Setter Property="Height" Value="1" />
+    <Setter Property="Background" Value="{StaticResource Brush.Border}" />
+    <Setter Property="Margin" Value="0,14" />
+  </Style>
+</ResourceDictionary>

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">مبدع — Mobdea Codec Pack</title>
+  <desc id="desc">A neon aperture fused with a play prism, orbital digital waves and film-strip perforations.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070A12"/>
+      <stop offset="0.52" stop-color="#0D1422"/>
+      <stop offset="1" stop-color="#11101E"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00F5D4" stop-opacity="0.9"/>
+      <stop offset="0.5" stop-color="#4FD6FF" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#9D4EDD" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="play" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7CFFEA"/>
+      <stop offset="0.35" stop-color="#00F5D4"/>
+      <stop offset="0.72" stop-color="#46D7FF"/>
+      <stop offset="1" stop-color="#9D4EDD"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00F5D4"/>
+      <stop offset="0.58" stop-color="#42D9FF"/>
+      <stop offset="1" stop-color="#7B2CBF"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#00F5D4" stop-opacity="0.38"/>
+      <stop offset="0.56" stop-color="#00F5D4" stop-opacity="0.09"/>
+      <stop offset="1" stop-color="#00F5D4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="violet" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#9D4EDD" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#9D4EDD" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="22" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="52"/>
+    </filter>
+  </defs>
+
+  <!-- Base tile -->
+  <rect width="1024" height="1024" rx="228" fill="url(#bg)"/>
+  <rect x="12" y="12" width="1000" height="1000" rx="218" fill="none" stroke="url(#edge)" stroke-width="4" opacity="0.85"/>
+
+  <!-- Ambient light -->
+  <ellipse cx="470" cy="452" rx="430" ry="430" fill="url(#halo)" filter="url(#softGlow)"/>
+  <ellipse cx="770" cy="740" rx="310" ry="310" fill="url(#violet)" filter="url(#softGlow)"/>
+
+  <!-- Film strip perforations -->
+  <g fill="#FFFFFF" opacity="0.13">
+    <rect x="52" y="300" width="34" height="54" rx="13"/>
+    <rect x="52" y="398" width="34" height="54" rx="13"/>
+    <rect x="52" y="496" width="34" height="54" rx="13"/>
+    <rect x="52" y="594" width="34" height="54" rx="13"/>
+    <rect x="938" y="300" width="34" height="54" rx="13"/>
+    <rect x="938" y="398" width="34" height="54" rx="13"/>
+    <rect x="938" y="496" width="34" height="54" rx="13"/>
+    <rect x="938" y="594" width="34" height="54" rx="13"/>
+  </g>
+
+  <!-- Outer orbital aperture -->
+  <g filter="url(#glow)">
+    <circle cx="512" cy="476" r="294" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="2" stroke-dasharray="5 18"/>
+    <path d="M 274,362 A 294,294 0 0 1 512,182" fill="none" stroke="url(#ring)" stroke-width="15" stroke-linecap="round"/>
+    <path d="M 750,362 A 294,294 0 0 1 806,476" fill="none" stroke="#9D4EDD" stroke-width="15" stroke-linecap="round" opacity="0.95"/>
+    <path d="M 512,770 A 294,294 0 0 1 250,650" fill="none" stroke="#00F5D4" stroke-width="11" stroke-linecap="round" opacity="0.8"/>
+  </g>
+
+  <!-- Aperture blades -->
+  <g transform="translate(512 476)" fill="none" stroke="url(#ring)" stroke-width="12" stroke-linecap="round" filter="url(#glow)">
+    <path d="M -188,-66 A 200,200 0 0 1 -32,-198" opacity="0.9"/>
+    <path d="M 54,-195 A 200,200 0 0 1 184,-75" opacity="0.75"/>
+    <path d="M 192,64 A 200,200 0 0 1 89,180" opacity="0.55"/>
+    <path d="M -72,187 A 200,200 0 0 1 -190,63" opacity="0.4"/>
+  </g>
+  <circle cx="512" cy="476" r="151" fill="#080C14" stroke="#2AFFFFFF" stroke-width="2"/>
+  <circle cx="512" cy="476" r="151" fill="none" stroke="url(#ring)" stroke-width="3" opacity="0.55"/>
+
+  <!-- Play prism -->
+  <g filter="url(#glow)">
+    <path d="M 445,364
+             C 445,345 465,333 482,343
+             L 626,425
+             C 646,437 646,467 626,479
+             L 482,561
+             C 465,571 445,559 445,540 Z"
+          fill="url(#play)"/>
+    <path d="M 476,390 L 596,458 L 476,526 Z" fill="#061017" opacity="0.24"/>
+  </g>
+
+  <!-- Digital wave nodes -->
+  <g fill="none" stroke="#00F5D4" stroke-linecap="round">
+    <path d="M 286,742 C 334,742 336,690 386,690 C 436,690 438,742 488,742 C 538,742 540,690 590,690 C 640,690 642,742 692,742 C 726,742 742,724 752,704"
+          stroke-width="7" opacity="0.9" filter="url(#glow)"/>
+    <path d="M 286,782 C 340,782 340,808 392,808 C 444,808 444,782 496,782 C 548,782 548,808 600,808 C 652,808 652,782 704,782 C 734,782 748,766 760,750"
+          stroke-width="3" opacity="0.35"/>
+  </g>
+  <g>
+    <circle cx="286" cy="742" r="10" fill="#00F5D4"/>
+    <circle cx="752" cy="704" r="8" fill="#9D4EDD"/>
+    <circle cx="760" cy="750" r="5" fill="#FFFFFF" opacity="0.5"/>
+  </g>
+
+  <!-- Corner registration marks -->
+  <g stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="3">
+    <path d="M 96,112 h 56 M 96,112 v 56"/>
+    <path d="M 928,112 h -56 M 928,112 v 56"/>
+    <path d="M 96,912 h 56 M 96,912 v -56"/>
+    <path d="M 928,912 h -56 M 928,912 v -56"/>
+  </g>
+</svg>

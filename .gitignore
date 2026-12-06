@@ -1,0 +1,29 @@
+# Build output
+artifacts/
+artifacts-*.log
+bin/
+obj/
+publish/
+dist/
+*.user
+*.suo
+.vs/
+TestResults/
+
+# Payload binaries are fetched, never committed (licenses differ per component)
+installer/payload/**
+!installer/payload/README.md
+!installer/payload/.gitkeep
+installer/prereqs/
+
+# Signing material must live outside the repository.
+*.pfx
+*.p12
+*_private_key.pem
+manifest_private_key.pem
+
+# Local runtime data
+src/Mobdea.App/Localization/*.user.json
+docs/*.tmp
+build.log
+installer/cache/

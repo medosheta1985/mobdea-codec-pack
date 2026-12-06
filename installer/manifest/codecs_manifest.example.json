@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "channel": "stable",
+  "publishedAt": "2026-01-01T00:00:00Z",
+  "managerMinimumVersion": "1.0.0",
+  "notes": "EXAMPLE ONLY. URLs and hashes are placeholders. Generate a real manifest with scripts/New-CodecManifest.ps1 and sign it before publishing.",
+  "packages": [
+    {
+      "id": "lav-filters",
+      "name": "LAV Filters",
+      "version": "0.79.2",
+      "kind": "splitter",
+      "vendor": "LAV Team",
+      "homepage": "https://github.com/Nevcairiel/LAVFilters",
+      "license": "GPL-2.0",
+      "releaseNotesUrl": "https://github.com/Nevcairiel/LAVFilters/releases",
+      "changelog": "Example manifest entry. Replace this text with the upstream release notes.",
+      "files": [
+        {
+          "targetPath": "Codecs\\x64\\LAVSplitter.ax",
+          "url": "https://example.invalid/releases/lav/0.79.2/x64/LAVSplitter.ax",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "sizeBytes": 2416640,
+          "architecture": "x64",
+          "register": true
+        },
+        {
+          "targetPath": "Codecs\\x64\\LAVVideo.ax",
+          "url": "https://example.invalid/releases/lav/0.79.2/x64/LAVVideo.ax",
+          "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "sizeBytes": 6823936,
+          "architecture": "x64",
+          "register": true
+        },
+        {
+          "targetPath": "Codecs\\x64\\LAVAudio.ax",
+          "url": "https://example.invalid/releases/lav/0.79.2/x64/LAVAudio.ax",
+          "sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+          "sizeBytes": 4218880,
+          "architecture": "x64",
+          "register": true
+        }
+      ]
+    },
+    {
+      "id": "mpc-video-renderer",
+      "name": "MPC Video Renderer",
+      "version": "0.9.4",
+      "kind": "renderer",
+      "vendor": "Aleksoid",
+      "homepage": "https://github.com/Aleksoid1978/VideoRenderer",
+      "license": "GPL-3.0",
+      "releaseNotesUrl": "https://github.com/Aleksoid1978/VideoRenderer/releases",
+      "changelog": "Example manifest entry for the Direct3D 11 renderer.",
+      "files": [
+        {
+          "targetPath": "Codecs\\x64\\MpcVideoRenderer64.ax",
+          "url": "https://example.invalid/releases/mpcvr/0.9.4/MpcVideoRenderer64.ax",
+          "sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+          "sizeBytes": 1976320,
+          "architecture": "x64",
+          "register": true
+        }
+      ]
+    },
+    {
+      "id": "madvr",
+      "name": "madVR",
+      "version": "0.99.1",
+      "kind": "renderer",
+      "vendor": "madshi",
+      "homepage": "https://madvr.com/",
+      "license": "Freeware",
+      "releaseNotesUrl": "https://madvr.com/",
+      "changelog": "madVR is fetched from its upstream distribution and is not redistributed by Mobdea.",
+      "files": [
+        {
+          "targetPath": "Codecs\\madVR\\madVR.ax",
+          "url": "https://example.invalid/releases/madvr/0.99.1/madVR.ax",
+          "sha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "sizeBytes": 38141952,
+          "architecture": "x64",
+          "register": true
+        }
+      ]
+    },
+    {
+      "id": "mediainfo",
+      "name": "MediaInfo",
+      "version": "24.12",
+      "kind": "utility",
+      "vendor": "MediaArea",
+      "homepage": "https://mediaarea.net/en/MediaInfo",
+      "license": "BSD-2-Clause",
+      "releaseNotesUrl": "https://mediaarea.net/en/MediaInfo/Download/Windows",
+      "changelog": "Deep media metadata inspector.",
+      "files": [
+        {
+          "targetPath": "MediaInfo\\MediaInfo.exe",
+          "url": "https://example.invalid/releases/mediainfo/24.12/MediaInfo.exe",
+          "sha256": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "sizeBytes": 3819520,
+          "architecture": "x64",
+          "register": false
+        },
+        {
+          "targetPath": "MediaInfo\\MediaInfo.dll",
+          "url": "https://example.invalid/releases/mediainfo/24.12/MediaInfo.dll",
+          "sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+          "sizeBytes": 4513792,
+          "architecture": "x64",
+          "register": false
+        }
+      ]
+    },
+    {
+      "id": "icaros",
+      "name": "Icaros",
+      "version": "3.3.3",
+      "kind": "thumbnailProvider",
+      "vendor": "Icaros",
+      "homepage": "https://shark007.net/tools.html",
+      "license": "Freeware",
+      "releaseNotesUrl": "https://shark007.net/tools.html",
+      "changelog": "Explorer thumbnail and property handler for Matroska and friends.",
+      "files": [
+        {
+          "targetPath": "Codecs\\Thumbnails\\IcarosShellProp64.dll",
+          "url": "https://example.invalid/releases/icaros/3.3.3/IcarosShellProp64.dll",
+          "sha256": "2222222222222222222222222222222222222222222222222222222222222222",
+          "sizeBytes": 583680,
+          "architecture": "x64",
+          "register": true
+        }
+      ]
+    },
+    {
+      "id": "libmpv",
+      "name": "libmpv player engine",
+      "version": "0.39.0",
+      "kind": "utility",
+      "vendor": "mpv",
+      "homepage": "https://mpv.io/",
+      "license": "LGPL-2.1-or-later",
+      "releaseNotesUrl": "https://github.com/mpv-player/mpv/releases",
+      "changelog": "Native GPU playback core used by Mobdea Player.",
+      "files": [
+        {
+          "targetPath": "Player\\libmpv-2.dll",
+          "url": "https://example.invalid/releases/mpv/0.39.0/libmpv-2.dll",
+          "sha256": "3333333333333333333333333333333333333333333333333333333333333333",
+          "sizeBytes": 31731712,
+          "architecture": "x64",
+          "register": false
+        }
+      ]
+    },
+    {
+      "id": "yt-dlp",
+      "name": "yt-dlp",
+      "version": "2026.01.01",
+      "kind": "utility",
+      "vendor": "yt-dlp",
+      "homepage": "https://github.com/yt-dlp/yt-dlp",
+      "license": "Unlicense",
+      "releaseNotesUrl": "https://github.com/yt-dlp/yt-dlp/releases",
+      "changelog": "Network stream resolver.",
+      "files": [
+        {
+          "targetPath": "Tools\\yt-dlp.exe",
+          "url": "https://example.invalid/releases/yt-dlp/2026.01.01/yt-dlp.exe",
+          "sha256": "4444444444444444444444444444444444444444444444444444444444444444",
+          "sizeBytes": 17891328,
+          "architecture": "x64",
+          "register": false
+        }
+      ]
+    },
+    {
+      "id": "xy-subfilter",
+      "name": "xy-VSFilter",
+      "version": "3.2.0.808",
+      "kind": "subtitle",
+      "vendor": "pinterf",
+      "homepage": "https://github.com/pinterf/xy-VSFilter",
+      "license": "GPL-3.0",
+      "releaseNotesUrl": "https://github.com/pinterf/xy-VSFilter/releases",
+      "changelog": "Advanced ASS/SSA subtitle renderer for DirectShow.",
+      "files": [
+        {
+          "targetPath": "Codecs\\x64\\VSFilter.dll",
+          "url": "https://example.invalid/releases/xy-vsfilter/3.2.0.808/VSFilter.dll",
+          "sha256": "5555555555555555555555555555555555555555555555555555555555555555",
+          "sizeBytes": 1104896,
+          "architecture": "x64",
+          "register": true
+        }
+      ]
+    }
+  ]
+}

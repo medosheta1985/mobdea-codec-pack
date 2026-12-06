@@ -1,0 +1,158 @@
+<UserControl x:Class="Mobdea.App.Views.ToolsView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:loc="clr-namespace:Mobdea.App.Localization"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d" d:DesignHeight="1000" d:DesignWidth="1200">
+  <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+    <StackPanel Margin="34,20,34,34">
+
+      <Grid>
+        <StackPanel>
+          <TextBlock Text="{loc:Tr Tools.Title}" Style="{StaticResource Text.H2}" />
+          <TextBlock Text="{loc:Tr Tools.Subtitle}" Style="{StaticResource Text.Small}" Margin="0,5,0,0" MaxWidth="680" />
+        </StackPanel>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Top">
+          <Border Style="{StaticResource Pill}" Margin="0,0,8,0">
+            <StackPanel Orientation="Horizontal">
+              <Ellipse Width="6" Height="6" Fill="{StaticResource Brush.Success}" VerticalAlignment="Center" />
+              <TextBlock Text="{Binding Summary}" FontSize="9.5" Margin="6,0,0,0"
+                         Foreground="{StaticResource Brush.TextSecondary}" />
+            </StackPanel>
+          </Border>
+          <Button Command="{Binding RunCommand}" Style="{StaticResource Button.Primary}" Padding="15,9">
+            <StackPanel Orientation="Horizontal">
+              <Path Data="M20 12a8 8 0 1 1-2.3-5.7M20 3v6h-6" Stroke="#041014" StrokeThickness="1.8"
+                    Width="13" Height="13" Stretch="Uniform" VerticalAlignment="Center" />
+              <TextBlock Text="{loc:Tr Tools.Run}" Margin="7,0,0,0" FontWeight="Bold" FontSize="11" />
+            </StackPanel>
+          </Button>
+        </StackPanel>
+      </Grid>
+
+      <Grid Margin="0,16,0,0">
+        <Grid.ColumnDefinitions>
+          <ColumnDefinition Width="1.35*" />
+          <ColumnDefinition Width="0.75*" />
+        </Grid.ColumnDefinitions>
+
+        <!-- Diagnostics -->
+        <Border Grid.Column="0" Style="{StaticResource CardBorder}" Padding="20,17" Margin="0,0,8,0"
+                VerticalAlignment="Top">
+          <StackPanel>
+            <Grid>
+              <StackPanel>
+                <TextBlock Text="{loc:Tr Tools.Title}" Style="{StaticResource Text.H3}" />
+                <TextBlock Text="{loc:Tr Tools.LastRun}" FontSize="9"
+                           Foreground="{StaticResource Brush.TextMuted}" Margin="0,2,0,0" />
+              </StackPanel>
+              <Button Command="{Binding RepairAllCommand}" Style="{StaticResource Button.Secondary}"
+                      HorizontalAlignment="Right" Padding="12,8" FontSize="10"
+                      Content="{loc:Tr Tools.RepairAll}" />
+            </Grid>
+
+            <TextBlock Text="{loc:Tr Tools.NoChecks}" Style="{StaticResource Text.Small}" Margin="0,25,0,20"
+                       Visibility="{Binding HasRun, Converter={StaticResource BoolToVisibility}, ConverterParameter=invert}" />
+
+            <ItemsControl ItemsSource="{Binding Diagnostics}" Margin="0,12,0,0">
+              <ItemsControl.ItemTemplate>
+                <DataTemplate>
+                  <Border Background="#0AFFFFFF" BorderBrush="#12FFFFFF" BorderThickness="1" CornerRadius="11"
+                          Padding="13,11" Margin="0,0,0,6">
+                    <Grid>
+                      <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="36" />
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                      </Grid.ColumnDefinitions>
+                      <Border Width="32" Height="32" CornerRadius="9" Background="#10FFFFFF" VerticalAlignment="Top">
+                        <Ellipse Width="9" Height="9" Fill="{Binding Status, Converter={StaticResource StatusBrush}}" />
+                      </Border>
+                      <StackPanel Grid.Column="1" Margin="10,0,10,0">
+                        <StackPanel Orientation="Horizontal">
+                          <TextBlock Text="{Binding Title}" FontSize="11" FontWeight="SemiBold" />
+                          <Border Background="#10FFFFFF" CornerRadius="6" Padding="5,2" Margin="7,0,0,0"
+                                  VerticalAlignment="Center">
+                            <TextBlock Text="{Binding StatusText}" FontSize="7.5"
+                                       Foreground="{Binding Status, Converter={StaticResource StatusBrush}}" />
+                          </Border>
+                        </StackPanel>
+                        <TextBlock Text="{Binding Detail}" FontSize="9" Foreground="{StaticResource Brush.TextMuted}"
+                                   TextWrapping="Wrap" Margin="0,3,0,0" />
+                      </StackPanel>
+                      <Button Grid.Column="2" Content="{Binding FixLabel}" Command="{Binding FixCommand}"
+                              Style="{StaticResource Button.Chip}" Padding="9,5" VerticalAlignment="Center"
+                              Visibility="{Binding CanFix, Converter={StaticResource BoolToVisibility}}" />
+                    </Grid>
+                  </Border>
+                </DataTemplate>
+              </ItemsControl.ItemTemplate>
+            </ItemsControl>
+
+            <Border Background="#0EFFB020" BorderBrush="#22FFB020" BorderThickness="1" CornerRadius="10"
+                    Padding="12,9" Margin="0,8,0,0">
+              <TextBlock Text="{loc:Tr Tools.AdminHint}" FontSize="8.5" Foreground="{StaticResource Brush.Warning}"
+                         TextWrapping="Wrap" />
+            </Border>
+          </StackPanel>
+        </Border>
+
+        <!-- Right column -->
+        <StackPanel Grid.Column="1" Margin="8,0,0,0">
+          <Border Style="{StaticResource CardBorder}" Padding="18,16">
+            <StackPanel>
+              <TextBlock Text="{loc:Tr Tools.Repair}" Style="{StaticResource Text.H3}" />
+              <TextBlock Text="{loc:Tr Tools.RepairNote}" Style="{StaticResource Text.Small}" FontSize="9"
+                         Margin="0,4,0,10" />
+              <Button Content="{loc:Tr Tools.Reregister}" Command="{Binding ReregisterCommand}"
+                      Style="{StaticResource Button.Secondary}" HorizontalContentAlignment="Left"
+                      Padding="12,10" Margin="0,0,0,6" FontSize="10" />
+              <Button Content="{loc:Tr Tools.RestartAudio}" Command="{Binding RestartAudioCommand}"
+                      Style="{StaticResource Button.Secondary}" HorizontalContentAlignment="Left"
+                      Padding="12,10" Margin="0,0,0,6" FontSize="10" />
+              <Button Content="{loc:Tr Tools.ClearThumbs}" Command="{Binding ClearThumbnailsCommand}"
+                      Style="{StaticResource Button.Secondary}" HorizontalContentAlignment="Left"
+                      Padding="12,10" FontSize="10" />
+              <TextBlock Text="{loc:Tr Tools.MfNote}" FontSize="8.2" Foreground="{StaticResource Brush.TextMuted}"
+                         TextWrapping="Wrap" Margin="0,9,0,0" />
+            </StackPanel>
+          </Border>
+
+          <Border Style="{StaticResource CardBorder}" Padding="18,16" Margin="0,12,0,0">
+            <StackPanel>
+              <Grid>
+                <TextBlock Text="{loc:Tr Tools.Log}" Style="{StaticResource Text.H3}" />
+                <Button Style="{StaticResource Button.Icon}" Command="{Binding CopyLogCommand}"
+                        HorizontalAlignment="Right" ToolTip="{loc:Tr Tools.CopyLog}">
+                  <Path Data="M8 8h10v12H8zM6 16H4V4h10v2" Stroke="{StaticResource Brush.TextMuted}"
+                        StrokeThickness="1.3" Width="13" Height="13" Stretch="Uniform" />
+                </Button>
+              </Grid>
+              <TextBox Text="{Binding LogText, Mode=OneWay}" IsReadOnly="True" AcceptsReturn="True"
+                       Style="{StaticResource TextBox.Mobdea}" FontFamily="{StaticResource Font.Mono}"
+                       FontSize="8.5" Height="180" VerticalScrollBarVisibility="Auto" Margin="0,10,0,0" />
+              <StackPanel Orientation="Horizontal" Margin="0,8,0,0">
+                <Button Content="{loc:Tr Tools.OpenLogs}" Command="{Binding OpenLogsCommand}"
+                        Style="{StaticResource Button.Ghost}" Padding="0,4" FontSize="9" />
+                <Button Content="{loc:Tr Tools.OpenUninstall}" Command="{Binding OpenInstalledAppsCommand}"
+                        Style="{StaticResource Button.Ghost}" Padding="12,4" FontSize="9" />
+              </StackPanel>
+            </StackPanel>
+          </Border>
+
+          <Border Style="{StaticResource CardBorder}" Padding="18,16" Margin="0,12,0,0">
+            <StackPanel>
+              <TextBlock Text="{loc:Tr Tools.DangerTitle}" Style="{StaticResource Text.H3}" />
+              <TextBlock Text="{loc:Tr Tools.DangerHint}" Style="{StaticResource Text.Small}" FontSize="9"
+                         Margin="0,4,0,10" />
+              <Button Content="{loc:Tr Tools.ResetSettings}" Command="{Binding ResetSettingsCommand}"
+                      Style="{StaticResource Button.Danger}" HorizontalContentAlignment="Left"
+                      Padding="12,9" FontSize="10" />
+            </StackPanel>
+          </Border>
+        </StackPanel>
+      </Grid>
+    </StackPanel>
+  </ScrollViewer>
+</UserControl>
