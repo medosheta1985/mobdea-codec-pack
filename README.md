@@ -18,6 +18,35 @@ codec updater.
 - **Release page:** [v1.0.0](https://github.com/medosheta1985/mobdea-codec-pack/releases/tag/v1.0.0)
 - **Setup SHA-256:** `286b62f5959f2793bc133f083adb85e0b59dc9f6b173e97ded5c351aabf2e440`
 
+### Installer or source?
+
+The **Release** contains ready-to-install binaries and a portable build. It does
+not contain editable source code.
+
+The **repository** contains the full C#/WPF source, installer scripts and build
+instructions. Clone it with:
+
+```powershell
+git clone https://github.com/medosheta1985/mobdea-codec-pack.git
+cd mobdea-codec-pack
+```
+
+Or download the source ZIP:
+
+<https://github.com/medosheta1985/mobdea-codec-pack/archive/refs/heads/main.zip>
+
+Codec/player binaries are intentionally not committed. To build the full
+All-in-One payload on a fresh machine, run:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File scripts/build-offline-bundle.ps1
+powershell -ExecutionPolicy Bypass -File scripts/build.ps1 -Version 1.0.0
+```
+
+Building requires .NET 8 SDK, Inno Setup 6 and 7-Zip (Python/Pillow only if
+regenerating the icon). If the installed program is deleted, the GitHub source
+and Release remain available independently.
+
 ![Mobdea dashboard](docs/screenshot-dashboard.png)
 
 *Player frame: Big Buck Bunny, Â© Blender Foundation, CC BY 3.0. The screenshot
